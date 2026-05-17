@@ -1,0 +1,9 @@
+{
+  "name": "vercel-bkash-ss-generator",
+  "version": "1.0.0",
+  "description": "Dynamic bKash Success Screenshot Generator using Vercel OG",
+  "main": "index.js",
+  "dependencies": {
+    "@vercel/og": "^0.6.4"
+  }
+}
